@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="hi"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#12040f">
+<title>Blackers Samarth</title>
+<link rel="manifest" href="samarth.json">
+<link rel="icon" href="samarth-192.png"><link rel="apple-touch-icon" href="samarth-192.png">
+<style>html,body{margin:0;height:100%;background:#12040f}iframe{border:0;width:100%;height:100%;display:block}</style>
+</head><body>
+<script>
+var KEYS=["bk_SAMARTH","bkc_SAMARTH"];
+window.addEventListener("message",function(e){
+ if(!/^https:\/\/[a-z0-9-]+script\.googleusercontent\.com$/.test(e.origin)||!e.data)return;
+ if(e.data.bk==="get"){var v={};KEYS.forEach(function(k){try{var x=localStorage.getItem(k);if(x!==null)v[k]=x;}catch(z){}});e.source.postMessage({bk:"all",v:v},e.origin);}
+ if(e.data.bk==="save"&&KEYS.indexOf(e.data.k)>=0){try{localStorage.setItem(e.data.k,e.data.v);}catch(z){}}
+});
+</script>
+<iframe credentialless src="https://script.google.com/macros/s/AKfycbxXPaO98r2zSvxkVMmGs9QnRyn_RIP7zTaGVV0LTdeOe6SkPvkT11Fmcjs3dvKsT9OH/exec?s=SAMARTH" title="Blackers Samarth"></iframe>
+</body></html>
